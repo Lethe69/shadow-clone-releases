@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
+  "versionCode": 4,
+  "versionName": "1.2.1",
   "downloadUrl": "https://github.com/Lethe69/shadow-clone-releases/releases/latest/download/ShadowClone-direct.apk",
-  "notes": "Shadow Clone v1.2.0: Pro Stealth Vault (hide cloned apps from Home Screen, App Drawer & notifications with 1-tap Wake & Launch + Auto-Re-Hide)."
+  "notes": "Shadow Clone v1.2.1: Direct in-app update installer with live progress bar (no browser downloads)."
 }
