@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.2.1",
+  "versionCode": 5,
+  "versionName": "1.2.2",
   "downloadUrl": "https://github.com/Lethe69/shadow-clone-releases/releases/latest/download/ShadowClone-direct.apk",
-  "notes": "Shadow Clone v1.2.1: Direct in-app update installer with live progress bar (no browser downloads)."
+  "notes": "Shadow Clone v1.2.2: Fixed Freeze & Hide All bridge error, fixed Shadow Tray widget displaying cloned apps on Xiaomi/HyperOS, and restored clear Freeze & Hide labels."
 }
