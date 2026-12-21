@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.2.2",
+  "versionCode": 6,
+  "versionName": "1.3.0",
   "downloadUrl": "https://github.com/Lethe69/shadow-clone-releases/releases/latest/download/ShadowClone-direct.apk",
-  "notes": "Shadow Clone v1.2.2: Fixed Freeze & Hide All bridge error, fixed Shadow Tray widget displaying cloned apps on Xiaomi/HyperOS, and restored clear Freeze & Hide labels."
+  "notes": "Shadow Clone v1.3.0: Fixed Shadow Tray widget tapping straight into cloned apps, extended Fingerprint/PIN App Lock to Shadow Tray & pinned shortcuts with 1-tap Stealth Vault hide prompt, and instant temp APK cleanup after Direct updates."
 }
