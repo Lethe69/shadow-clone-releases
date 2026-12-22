@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.4.0",
+  "versionCode": 9,
+  "versionName": "1.4.1",
   "downloadUrl": "https://github.com/Lethe69/shadow-clone-releases/releases/latest/download/ShadowClone-direct.apk",
-  "notes": "Shadow Clone v1.4.0: Vault-by-Default! Newly cloned apps now auto-hide inside Shadow Clone (no unlocked home-screen icon on Free — airtight with App Lock!), while Pro unlocks Keep on Home Screen & 24/7 Live Notifications, Shadow Tray, App Lock, and Unlimited Clones."
+  "notes": "Shadow Clone v1.4.1: Fixed pre-installed OEM Work Profile system apps & keyboards (Contacts, Files, Celia Keyboard, SwiftKey, Gboard) appearing in My Clones and consuming the Free 2-clone quota on Huawei, Samsung, Pixel, and other devices."
 }
