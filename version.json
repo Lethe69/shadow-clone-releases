@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.4.1",
+  "versionCode": 10,
+  "versionName": "1.4.2",
   "downloadUrl": "https://github.com/Lethe69/shadow-clone-releases/releases/latest/download/ShadowClone-direct.apk",
-  "notes": "Shadow Clone v1.4.1: Fixed pre-installed OEM Work Profile system apps & keyboards (Contacts, Files, Celia Keyboard, SwiftKey, Gboard) appearing in My Clones and consuming the Free 2-clone quota on Huawei, Samsung, Pixel, and other devices."
+  "notes": "Shadow Clone v1.4.2: Automatically hides the confusing duplicate Work-Profile Shadow Clone icon inside the Work folder (using LauncherApps.isPackageEnabled for reliable profile detection) and adds a clean helper notice if ever opened."
 }
