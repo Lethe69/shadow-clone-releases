@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.3.1",
+  "versionCode": 8,
+  "versionName": "1.4.0",
   "downloadUrl": "https://github.com/Lethe69/shadow-clone-releases/releases/latest/download/ShadowClone-direct.apk",
-  "notes": "Shadow Clone v1.3.1: Hidden Stealth Vault clones now stay visible & Fingerprint-locked inside Shadow Tray (so you can remove unlocked home-screen briefcase icons completely), added 1-tap Hide button on Shadow Tray, fixed stealth wake, and added Android OS Work Profile Lock setup."
+  "notes": "Shadow Clone v1.4.0: Vault-by-Default! Newly cloned apps now auto-hide inside Shadow Clone (no unlocked home-screen icon on Free — airtight with App Lock!), while Pro unlocks Keep on Home Screen & 24/7 Live Notifications, Shadow Tray, App Lock, and Unlimited Clones."
 }
